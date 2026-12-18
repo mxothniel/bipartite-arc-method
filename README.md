@@ -5,7 +5,7 @@
 Designed and developed by **Othniel Etienne** for **Fondasyon Ann Inove**, as an open educational initiative made in Haiti.
 
 - **Live app:** https://mxothniel.github.io/bipartite-arc-method/
-- **DOI:** [10.5281/zenodo.24197454](https://doi.org/10.5281/zenodo.24197454) *(replace after your first Zenodo release)*
+- **DOI:** [10.5281/zenodo.24197454](https://doi.org/10.5281/zenodo.24197454) 
 - **Languages:** English, Français, Kreyòl ayisyen, Español
 
 ## The originality
